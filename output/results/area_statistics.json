@@ -1,0 +1,11 @@
+{
+  "flood_area_km2": 634.09,
+  "atlas_reference_km2": 602.29,
+  "difference_pct": 5.3,
+  "flood_date_window": "2022-06-22 to 2022-06-30",
+  "pre_flood_window": "2022-04-01 to 2022-05-15",
+  "orbit_pass": "DESCENDING",
+  "speckle_filter_radius_m": 100,
+  "pre_flood_threshold_db": -20.48,
+  "flood_date_threshold_db": -20.59
+}

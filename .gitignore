@@ -1,0 +1,14 @@
+# Raw satellite/large data
+data/raw/
+*.tif
+*.tiff
+
+data/reference/*.pdf
+
+# Colab/Jupyter checkpoints
+.ipynb_checkpoints/
+__pycache__/
+
+# Earth Engine credentials — never commit these
+*.json
+!area_statistics.json
