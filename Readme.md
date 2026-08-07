@@ -37,7 +37,7 @@ The 5.3% gap is discussed in the full report, not treated as noise — see
 
 **Figure 1 — Backscatter Histograms (Otsu Threshold Sanity Check)**
 
-![Backscatter histograms](C:/Users/ASUS/OneDrive/Documents/ML Project/sar-flood-mapping-barpeta/output/figures/histogram_sanity_check.png)
+![Backscatter histograms](output/figures/histogram_sanity_check.png)
 
 Pre-flood (left) and flood-date (right) VH backscatter distributions, both
 clearly bimodal, with Otsu-selected thresholds (red lines) placed at the
@@ -47,7 +47,7 @@ signal.
 
 **Figure 2 — Flood Extent Map**
 
-![Flood extent map](C:/Users/ASUS/OneDrive/Documents/ML Project/sar-flood-mapping-barpeta/output/figures/flood_extent_map.png)
+![Flood extent map](output/figures/flood_extent_map.png)
 
 Detected flood extent (blue) overlaid on Barpeta district. The Brahmaputra
 channel is correctly excluded (black) via the pre-flood water mask. The
@@ -79,7 +79,7 @@ visual basis for the double-bounce/residual-speckle discussion below.
 8. **Limitations documentation** — discrepancies investigated and reported,
    not hidden.
 
-Full methodology and reasoning: [`report/SAR_Flood_Mapping_Barpeta_Report.docx`](C:/Users/ASUS/OneDrive/Documents/ML Project/sar-flood-mapping-barpeta/report/SAR_Flood_Mapping_Barpeta_Report.pdf)
+Full methodology and reasoning: ![`report\SAR_Flood_Mapping_Barpeta_Report.pdf`](report/SAR_Flood_Mapping_Barpeta_Report.pdf)
 
 ## Discrepancy Analysis and Limitations
 
