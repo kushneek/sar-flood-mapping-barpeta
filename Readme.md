@@ -129,7 +129,7 @@ scikit-image (Otsu thresholding) · matplotlib
 ## Setup
 
 ```bash
-pip install -r requirements.txt
+pip install -r Requirements.txt
 ```
 
 Requires an approved, registered Google Earth Engine account and Cloud
