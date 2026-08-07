@@ -113,7 +113,7 @@ sar-flood-mapping-barpeta/
 │   └── sar_flood_pipeline.ipynb
 ├── data/
 │   └── boundaries/              # Barpeta district shapefile (GADM)
-├── outputs/
+├── output/
 │   ├── figures/                 # histogram_sanity_check.png, flood_extent_map.png
 │   └── results/
 │       └── area_statistics.json # final run parameters and results (below)
